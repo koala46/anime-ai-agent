@@ -1,1 +1,1 @@
-
+This folder contains stored general user preferences in file preferences.txt and entries about anime that user watched in JSON format, with fields "time", "anime_name", "rating" (very negative, negative, neutral, positive, very positive) and "watch_status" (watching, completed or dropped) in file memories.json.
