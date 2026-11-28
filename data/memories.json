@@ -1,0 +1,26 @@
+[
+  {
+    "time": "2026-10-27T20:24:35.608859",
+    "anime_name": "Apothecary Diaries",
+    "rating": "very_positive",
+    "watch_status": "watching"
+  },
+  {
+    "time": "2026-10-27T20:31:57.363034",
+    "anime_name": "Violet Evergarden",
+    "rating": "very_positive",
+    "watch_status": "completed"
+  },
+  {
+    "time": "2026-10-28T09:15:24.584621",
+    "anime_name": "Clannad",
+    "rating": "positive",
+    "watch_status": "completed"
+  },
+  {
+    "time": "2026-10-28T18:11:00.977627",
+    "anime_name": "Konosuba",
+    "rating": "positive",
+    "watch_status": "completed"
+  }
+]
