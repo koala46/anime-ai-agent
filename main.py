@@ -44,7 +44,7 @@ for message in st.session_state.messages:
                 st.markdown(content)
 
 # Handle user input
-if prompt := st.chat_input("What do you want to do today?"):
+if prompt := st.chat_input("What do you want to watch today?"):
 
     # Add and display user message
     st.session_state.messages.append({
