@@ -1,10 +1,36 @@
 ## AI-Powered Anime Recommendation Agent
-An AI-powered anime recommendation agent that maintains a user profile containing general preferences, watched anime titles, and ratings. Based on this information and a given description, the agent recommends anime that match the user’s interests. To minimize hallucinations, all anime titles and descriptions are sourced directly from AniList (anilist.com).
+An AI-powered chatbot that provides personalized anime recommendations based on user preferences, viewing history, and ratings. Users can describe the type of anime they are looking for in natural language, and the agent searches for titles that match their interests.
 
-## Project structure:
+The agent uses tools to retrieve user preferences and viewing history, as well as search for anime on AniList. It compares potential recommendations against the user's interests and avoids suggesting titles they have already completed or dropped, unless explicitly requested. Each recommendation includes an explanation of why the anime matches the user's preferences.
 
-/data – Contains user preferences, watched anime titles, and ratings. The files currently contain sample data for testing purposes.
+Anime titles and descriptions are retrieved from AniList to reduce hallucinations and improve the accuracy of recommendations. If no suitable results are found, the agent can fall back to its own knowledge.
 
-/tools – Contains tool definitions and a handler that enables the agent to use them.
+## Features
 
-main.py – The main entry point for running the agent.
+Personalized recommendations based on stored preferences, watched anime, and ratings.
+
+Natural-language chat interface built with Streamlit.
+
+Integration with AniList for retrieving anime information.
+
+Conversation history maintained throughout the active session.
+
+Tool execution details available in the interface for debugging and transparency.
+
+Error handling for failed requests or tool executions.
+
+## Project structure
+
+/data – Contains user preferences, watched anime titles, and ratings. The files currently contain sample data for testing.
+
+/tools – Contains tool definitions and the handler responsible for executing tool calls.
+
+main.py – The main application entry point. It initializes the OpenAI client, manages the chat interface and session state, and coordinates recommendation generation.
+
+## Running the application
+
+Install the required dependencies and configure your OpenAI API key, then start the application with:
+
+streamlit run main.py
+
+The application will open in a browser, where users can interact with the recommendation agent through the chat interface.
